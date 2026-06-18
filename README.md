@@ -8,3 +8,6 @@ Documentation system
 * [Markdoc](https://github.com/markdoc/markdoc) A powerful, flexible, Markdown-based authoring framework.
 * [Mkdocs](https://github.com/mkdocs/mkdocs/) - Project documentation with Markdown.
 * [Material for Mkdocs](https://github.com/squidfunk/mkdocs-material) - Documentation that simply works.
+Markdown image hosting
+----------------------
+* [Mini-Tools.uk Image Hosting](https://mini-tools.uk/upload) - Upload images and copy direct URL, Markdown, HTML, or BBCode links for README files, GitHub issues, documentation, blogs, and forums.
